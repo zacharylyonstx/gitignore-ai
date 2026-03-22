@@ -1,0 +1,47 @@
+{
+  "name": "gitignore-ai",
+  "version": "1.0.0",
+  "description": "Generate smart .gitignore files by analyzing your project. Detects frameworks, IDEs, OS files, and secrets.",
+  "main": "index.js",
+  "bin": {
+    "gitignore-ai": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "gitignore",
+    "git",
+    "cli",
+    "developer-tools",
+    "productivity",
+    "automation",
+    "ignore",
+    "project-setup",
+    "scaffolding",
+    "devtools",
+    "code-quality",
+    "secrets-detection",
+    "framework-detection"
+  ],
+  "author": "Zachary Lyons",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zacharylyonstx/gitignore-ai"
+  },
+  "homepage": "https://github.com/zacharylyonstx/gitignore-ai#readme",
+  "bugs": {
+    "url": "https://github.com/zacharylyonstx/gitignore-ai/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "index.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
