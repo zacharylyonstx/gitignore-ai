@@ -1,5 +1,5 @@
 {
-  "name": "gitignore-ai",
+  "name": "@zacharylyonstx/gitignore-ai",
   "version": "1.0.0",
   "description": "Generate smart .gitignore files by analyzing your project. Detects frameworks, IDEs, OS files, and secrets.",
   "main": "index.js",
@@ -43,5 +43,8 @@
     "index.js",
     "LICENSE",
     "README.md"
-  ]
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
 }
